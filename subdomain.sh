@@ -15,7 +15,7 @@ CYAN='\033[0;36m'
 NC='\033[0m'
 
 # VirusTotal API Key
-VT_API_KEY="e4222fd2efaf53cd712689bed1a7c75d5751cb54440e64dc68f1c63c0c0310da"
+VT_API_KEY="put here api-key"
 
 # Usage Function
 usage() {
